@@ -43,7 +43,7 @@ lives here; model internals come from Hugging Face.
   request.
 - One topic per branch, cut from `main`: `feat|fix|chore|docs/<topic>`.
 - One session = one worktree:
-  `git worktree add ~/projets/wt/brainforge/<topic> -b <topic>`.
+  `git worktree add ~/projets/logout/brainforge/wt/<topic> -b <topic>`.
   The main clone stays on `main` and is never mutated by working sessions.
 - MR flow: push branch, `gh pr create`, CI green, at least one approval,
   squash-merge (`gh pr merge --squash --delete-branch`), delete the branch,
