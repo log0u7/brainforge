@@ -104,8 +104,8 @@ A simple, battle-tested gitflow for team work:
   mutated by working sessions; do the work in a worktree instead:
 
 ```bash
-git worktree add ~/projets/wt/brainforge/<topic> -b feat/<topic>
-cd ~/projets/wt/brainforge/<topic>
+git worktree add ~/projets/logout/brainforge/wt/<topic> -b feat/<topic>
+cd ~/projets/logout/brainforge/wt/<topic>
 uv sync               # worktrees have their own .venv
 ```
 
@@ -123,7 +123,7 @@ uv sync               # worktrees have their own .venv
 - Clean up once the work is merged:
 
 ```bash
-git worktree remove ~/projets/wt/brainforge/<topic>
+git worktree remove ~/projets/logout/brainforge/wt/<topic>
 ```
 
 ## Releases
