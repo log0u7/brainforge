@@ -13,7 +13,7 @@ Arms on identical splits and holdout:
 
 Each arm trains into its own directory (nothing shared), then evaluates
 on the same frozen post-cutoff holdout. The orchestrator renders a
-markdown comparison table for `docs/explanation/benchmark.md`.
+markdown comparison table for a benchmark report.
 
 Heavy imports are NOT needed at module level: the trainer and the gate
 are injected callables, so the unit suite runs without the training
@@ -153,7 +153,7 @@ def run_three_arm_benchmark(
 
 
 def render_markdown_table(results: dict[str, dict[str, Any]], domain: str = "security") -> str:
-    """Render the comparison table for docs/explanation/benchmark.md.
+    """Render the comparison table for a benchmark report.
 
     The secondary metric column comes from the domain pack's
     eval_secondary_metrics hook (ADR-0022): the security pack reports

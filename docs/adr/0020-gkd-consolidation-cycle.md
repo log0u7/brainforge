@@ -126,8 +126,8 @@ the sidecar path until benchmarked".
   failure keeps the previous checkpoint (regression test).
 * `docs/reference/cli.md` documents both the new strategy and the command;
   the docs-coverage test enforces it in CI.
-* The sidecar path's fate is decided by the three-arm benchmark published in
-  `docs/explanation/benchmark.md`; until then `train run --kd` stays usable.
+* The sidecar path's fate is decided by the three-arm benchmark
+  (`brainforge train bench`); until then `train run --kd` stays usable.
 
 ## Pros and Cons of the Options
 

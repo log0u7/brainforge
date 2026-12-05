@@ -60,7 +60,7 @@ loop definition domain-free. Concretely:
    first-class post-consolidation pass (ADR-0014 technique, port of the
    single-direction method without TransformerLens), and the roadmap adds
    OPD (reverse-KL dense reward over GRPOTrainer) and MoE support.
-4. **Teacher hot-swap**: the bench/export step (ADR-0021) is the wake
+4. **Teacher hot-swap**: the bench/export step is the wake
    boundary; the student that fails the gate becomes the curriculum input
    for the next wake, and a stronger teacher model can be swapped in
    without touching domain code.
@@ -106,6 +106,5 @@ loop definition domain-free. Concretely:
 * [ADR-0011](0011-generic-framework-positioning.md) (positioning)
 * [ADR-0006](0006-modular-domain-packs.md) (pack mechanism)
 * [ADR-0020](0020-gkd-consolidation-cycle.md) (GKD cycle)
-* [ADR-0021](0021-final-benchmark-contract.md) (bench contract)
 * Audit memory entry: "Audit brainforge: carte core vs CTF, 11 couplages"
 * SOTA memory entry: "SOTA distillation 2026 pour brainforge"
