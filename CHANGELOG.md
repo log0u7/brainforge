@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Removed the CTF-campaign benchmark apparatus to reduce `main` to a generic framework base: `experiments/` run results, the bench scripts under `scripts/`, the bench harness modules (`pilot`, `model_only_pilot`, `bench_lab`, `final_bench`, `preflight`) and their tests, the bench how-to/explanation docs and ADR-0021, and the campaign eval datasets. The full pre-cleanup tree and the benchmark results are preserved on branch `archive/main-pre-cleanup-20261205`.
+- Retracted the v1.0.0 "measured gains" claim pending an honest re-run of the benchmark on the clean base.
 - Eval V7 (GRPO 8B post-training, composition adapter, 16-record held-out expansion set, adapter trained on these same records): flag_exact 3/16 (unchanged vs V6 composition), vuln_emitted regressed 12/16 -> 7/16. GRPO on the expansion records does not improve one-shot transfer to held-out lab targets.
 - Eval expansion committed: results-2026-11-20.md (teacher-pilot data article for the 16-record held-out set) and the V5 grpo-expanded eval set (13 records, ctf-lictor ids).
 

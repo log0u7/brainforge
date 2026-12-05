@@ -28,13 +28,7 @@ rag/index/*
 !rag/index/.gitkeep
 datasets/*
 !datasets/.gitkeep
-!datasets/eval/
 experiments/*
-!experiments/.gitkeep
-!experiments/teacher-pilot/
-!experiments/eval/
-!experiments/ctf_ingest/
-!experiments/final-bench-results/
 
 # Secrets and env
 .env

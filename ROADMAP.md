@@ -35,7 +35,7 @@ Phases are cumulative. The MVP (phase 1) is implemented in this repository.
 - [x] Benchmark base model vs fine-tuned student, primarily on
       `test_postcutoff.jsonl` to prove analysis rather than recitation
       (first run 2026-10-26: pipeline demonstrated end to end, no gain
-      at the 6-record scale - numbers in `docs/explanation/benchmark.md`;
+      at the 6-record scale - results archived with the pre-cleanup tree;
       the 500-2000 record scale-up is the next lever)
 
 ## Phase 3 - Measure, ablate, extend

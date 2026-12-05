@@ -695,6 +695,9 @@ def test_disk_check_targets_output_dir(tmp_path, monkeypatch):
         len(header.encode()).to_bytes(8, "little") + header.encode() + b"\0\0\0\0"
     )
     monkeypatch.setattr(preflight.shutil, "disk_usage", fake_disk_usage)
+    # The output dir must exist for the disk check to run; build it under tmp_path.
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / _training().output_dir).mkdir(parents=True)
     run_preflight(_training(), model=str(model_dir))
     assert captured["path"] == Path(_training().output_dir)
 

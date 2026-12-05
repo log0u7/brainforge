@@ -9,7 +9,7 @@
 [![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)](https://platform.openai.com)
 [![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)](docs/how-to/ship-to-ollama.md)
 
-**Status:** [1.0.0](https://github.com/log0u7/brainforge/releases/tag/v1.0.0) released. Numbers and the honest reading: [benchmark](docs/explanation/benchmark.md).
+**Status:** [1.0.0](https://github.com/log0u7/brainforge/releases/tag/v1.0.0) released. The benchmark apparatus and numbers are being re-run on a clean base; no measured gains are claimed until then.
 
 ## What it is
 
@@ -194,7 +194,7 @@ context go to configured providers.
 
 | Area | Status |
 |---|---|
-| Maturity and evidence | 1.0.0: the end-to-end pipeline works and the training gains are measured. Numbers and the honest reading: [benchmark](docs/explanation/benchmark.md). Pin a commit and measure your own holdout. |
+| Maturity and evidence | the end-to-end pipeline works; the benchmark apparatus and numbers are being re-run on a clean base, so no training gains are claimed yet. Pin a commit and measure your own holdout. |
 | Mock mode | Deterministic schema filler for plumbing and tests. |
 | Training | QLoRA, full FT, KD and task evaluation need the training extra; run `brainforge train check` first. Details: [training reference](docs/reference/training.md). |
 | Judge separation | Enforced with providers and declared families; `warn` or `off` defeat it. |
