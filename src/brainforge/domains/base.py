@@ -227,8 +227,8 @@ class DomainPack(ABC):
         case: "Case | None" = None,
     ) -> GateResult:
         """Gate the step output. ``case`` carries verification material
-        (e.g. ``metadata.expected_flag``); packs that do not use it ignore
-        the parameter."""
+        (a pack-specific ground-truth field under ``metadata``); packs that
+        do not use it ignore the parameter."""
         pass
 
     @abstractmethod

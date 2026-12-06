@@ -5,9 +5,8 @@ unit tests can run without the training extra (GRPOTrainer wires them in
 at runtime).
 
 Rewards are registered in a global registry so domain packs can expose
-them (the CTF pack registers "ctf_flag" and "lab_loop" from
-brainforge.domains.ctf.rewards) and training configs can compose several
-weighted rewards: "ctf_flag*1.0,compliance*0.5".
+their own named reward functions, and training configs can compose
+several of them by name with weights: "reward_a*1.0,compliance*0.5".
 """
 
 from __future__ import annotations
@@ -46,7 +45,7 @@ def reward_names() -> list[str]:
 
 
 def compose_reward(spec: str, resolver: Callable[[str], RewardFn | None] | None = None) -> RewardFn:
-    """Compose weighted rewards: 'ctf_flag,compliance*0.5' (default weight 1).
+    """Compose weighted rewards: 'reward_a,compliance*0.5' (default weight 1).
 
     ``resolver`` lets a caller route names the registry does not hold
     (e.g. teacher_kl, whose reward fn needs the teacher URL and the

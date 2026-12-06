@@ -3,7 +3,7 @@
 The Thinking Machines on-policy distillation formulation (on-policy
 distillation as a dense reward inside GRPO): the reward is the teacher's
 negative log-likelihood of the student's completion, conditioned on the
-prompt. Unlike the binary ctf_flag reward it is dense (every token
+prompt. Unlike a binary success/failure reward it is dense (every token
 contributes signal) and it cannot be reward-hacked: the only way up is
 to match the teacher's distribution.
 
