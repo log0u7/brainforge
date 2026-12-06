@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Domain packs can now expose optional CLI subcommands via a
+  `DomainPack.cli()` hook, mounted automatically under the pack name.
+  The `ctf` command now comes from the CTF pack (`domains/ctf/cli.py`)
+  instead of a hand-wired entry.
+
 - Weighted GRPO reward composition including teacher_kl:
   compose_reward now consults a resolver for names the registry does
   not hold (teacher_kl needs the teacher URL and the student tokenizer).

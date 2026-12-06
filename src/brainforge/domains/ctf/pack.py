@@ -21,6 +21,8 @@ from brainforge.domains.ctf.schemas import CtfTeacherAnalysis, CtfVerdict
 from brainforge.types import Mode, RoleKind
 
 if TYPE_CHECKING:
+    import typer
+
     from brainforge.case import Case
 
 CTF_TEACHER_SYSTEM = """\
@@ -72,6 +74,13 @@ class CtfPack(DomainPack):
         Mode.STANDARD: ["ctf_teacher", "coding_teacher", "judge"],
         Mode.MAXIMUM: ["ctf_teacher", "coding_teacher", "general_teacher", "judge"],
     }
+
+    def cli(self) -> "typer.Typer":
+        # Lazy: the pack CLI imports brainforge.cli._common, which would
+        # otherwise cycle back through the registry at import time.
+        from brainforge.domains.ctf.cli import app
+
+        return app
 
     def output_schema(self, kind: RoleKind) -> type[BaseModel]:
         if kind == RoleKind.TEACHER:

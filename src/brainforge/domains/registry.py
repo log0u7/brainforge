@@ -23,6 +23,11 @@ def pack_names() -> list[str]:
     return sorted(_PACKS)
 
 
+def all_packs() -> list[DomainPack]:
+    """Registered packs, sorted by name (deterministic order)."""
+    return [_PACKS[name] for name in sorted(_PACKS)]
+
+
 def get_or_generic(name: str) -> DomainPack:
     pack = _PACKS.get(name)
     if pack is not None:

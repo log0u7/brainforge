@@ -259,7 +259,7 @@ def enrich_flags_cmd(
         stacklevel=2,
     )
     err_console.print("[yellow]deprecated: use ctf enrich-flags[/yellow]")
-    from brainforge.cli.ctf_cmd import enrich_flags_cmd as _enrich_flags_cmd
+    from brainforge.domains.ctf.cli import enrich_flags_cmd as _enrich_flags_cmd
 
     _enrich_flags_cmd(dataset=dataset, cases_dir=cases_dir)
 
@@ -285,7 +285,7 @@ def ingest_trajectories_cmd(
         stacklevel=2,
     )
     err_console.print("[yellow]deprecated: use ctf ingest-trajectories[/yellow]")
-    from brainforge.cli.ctf_cmd import (
+    from brainforge.domains.ctf.cli import (
         ingest_trajectories_cmd as _ingest_trajectories_cmd,
     )
 
