@@ -40,7 +40,7 @@ def assert_no_id_overlap(train_path: Path | str, eval_path: Path | str) -> None:
 
     A committed eval protocol input must be leak-free by construction:
     an overlap means the eval prompts were optimized during training and
-    any flag accuracy on them is in-sample, not a capability result.
+    any accuracy measured on them is in-sample, not a capability result.
     A missing eval file is not an error (some datasets have no split).
     """
     eval_p = Path(eval_path)

@@ -156,8 +156,8 @@ def render_markdown_table(results: dict[str, dict[str, Any]], domain: str = "sec
     """Render the comparison table for a benchmark report.
 
     The secondary metric column comes from the domain pack's
-    eval_secondary_metrics hook (ADR-0022): the security pack reports
-    cwe_accuracy, the CTF pack reports flag_accuracy.
+    eval_secondary_metrics hook (ADR-0022): each pack reports its own
+    (for example the security pack reports cwe_accuracy).
 
     n_records rides every row: the honesty rule of the first benchmark
     (report n with every number) applies here too.

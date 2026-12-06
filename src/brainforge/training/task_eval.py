@@ -124,9 +124,8 @@ def _budget_warning(records: list[dict], max_new_tokens: int) -> str | None:
 
     A token budget below the longest ground-truth completion (about one token
     per four characters) cuts every such answer mid-JSON: the outputs come
-    back unparseable and accuracy reads 0 by construction. Found by the
-    CTF eval runs, where 512- and 1024-token budgets truncated 1145-2168
-    token answers.
+    back unparseable and accuracy reads 0 by construction. Observed when
+    512- and 1024-token budgets truncated 1145-2168 token answers.
     """
     longest_chars = 0
     longest_id = None
