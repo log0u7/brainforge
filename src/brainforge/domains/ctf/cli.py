@@ -1,7 +1,7 @@
-"""CTF domain commands: flag ground truth stamping and trajectory ingest.
+"""CTF pack commands: flag ground truth stamping and trajectory ingest.
 
-These commands live here since ADR-0022 moved the flag ground-truth
-logic into the ctf pack: ``dataset enrich-flags`` and
+Contributed through ``CtfPack.cli()`` and mounted automatically as
+``brainforge ctf ...``. ``dataset enrich-flags`` and
 ``dataset ingest-trajectories`` are deprecated aliases delegating here,
 so ``ctf enrich-flags`` and ``ctf ingest-trajectories`` are the stable
 invocations going forward.

@@ -10,6 +10,8 @@ from brainforge.providers.base import ChatMessage
 from brainforge.types import Mode, RoleKind
 
 if TYPE_CHECKING:
+    import typer
+
     from brainforge.case import Case
 
 
@@ -106,6 +108,13 @@ class DomainPack(ABC):
     name: str = ""
     description: str = ""
     recommended_steps: ClassVar[dict[Mode, list[str]]] = {}
+
+    def cli(self) -> "typer.Typer | None":
+        """Optional Typer app of this pack's domain-specific subcommands,
+        mounted under the pack name. None (default) = no bespoke commands;
+        the pack is used through the generic verbs (pipeline run <domain>,
+        train --domain <domain>, ...)."""
+        return None
 
     def grpo_reward(self) -> str | None:
         """Verifiable GRPO reward name for this domain, or None when the
